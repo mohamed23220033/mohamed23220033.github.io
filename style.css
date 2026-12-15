@@ -110,9 +110,9 @@ html[data-theme="dark"] .btn-outline-dark{border-color:var(--line)}
 .in-badge.big{width:100%;height:100%;border-radius:12px;font-size:1rem}
 
 .hero-card{position:relative;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(14px);border-radius:24px;padding:32px 28px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.35)}
-.avatar-ring{width:132px;height:132px;margin:0 auto 16px;border-radius:50%;padding:4px;background:conic-gradient(from 0deg,#6366f1,#d946ef,#ec4899,#06b6d4,#14b8a6,#f59e0b,#6366f1);animation:spin-ring 8s linear infinite}
-@keyframes spin-ring{to{filter:hue-rotate(360deg)}}
-.avatar{width:100%;height:100%;border-radius:50%;background:linear-gradient(150deg,#1e1b4b,#3b0764);display:grid;place-items:center;font-family:'Poppins',sans-serif;font-size:2.4rem;font-weight:800;color:#fff;letter-spacing:2px}
+.avatar-ring{width:132px;height:132px;margin:0 auto 16px;border-radius:50%;padding:4px;background:conic-gradient(from 0deg,#6366f1,#d946ef,#ec4899,#06b6d4,#14b8a6,#f59e0b,#6366f1)}
+.avatar{width:100%;height:100%;border-radius:50%;background:linear-gradient(150deg,#1e1b4b,#3b0764);display:grid;place-items:center;font-family:'Poppins',sans-serif;font-size:2.4rem;font-weight:800;color:#fff;letter-spacing:2px;overflow:hidden}
+.avatar-img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block}
 .hero-card h3{color:#fff;font-size:1.25rem}
 .hero-card-role{color:#c4b5fd;font-weight:600;margin:2px 0 16px}
 .hero-card-meta{list-style:none;text-align:left;display:grid;gap:10px;margin-bottom:22px;color:#cbd5e1;font-size:.93rem}
@@ -201,7 +201,7 @@ html[data-theme="dark"] .tl-org{color:#c084fc}
 .filter-btn{padding:10px 22px;border-radius:999px;border:2px solid var(--line);background:var(--card);font-weight:700;font-size:.9rem;cursor:pointer;font-family:inherit;color:var(--muted);transition:.25s}
 .filter-btn:hover{border-color:#a5b4fc;color:var(--violet)}
 .filter-btn.active{background:var(--grad);border-color:transparent;color:#fff;box-shadow:0 10px 24px rgba(147,51,234,.42)}
-.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(330px,1fr));gap:26px}
+.projects-grid{display:grid;grid-template-columns:minmax(0,820px);justify-content:center;gap:26px}
 .project-card{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 28px rgba(15,23,42,.08);transition:transform .3s,box-shadow .3s,background .35s}
 .project-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-lg)}
 .project-card.hide{display:none}

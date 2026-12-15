@@ -30,5 +30,5 @@ the portfolio is the site root (`index.html`).
 
 All text (experience, projects, skills, certifications, links) comes from
 Mohamed Essam Sayed's CV: Power Platform Developer freelance (2024–Present),
-Student Programming Mentor at Ahram Canadian University, INMOOV and
-Python Task Manager projects, B.Sc. Computer Science (2020–2025).
+Student Programming Mentor at Ahram Canadian University, the INMOOV
+project, B.Sc. Computer Science (2020–2025).
