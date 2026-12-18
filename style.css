@@ -172,6 +172,7 @@ html[data-theme="dark"] .info-card a{color:#c084fc}
 .sc-teal .skill-icon{background:var(--grad-cyan)}
 .sc-pink .skill-icon{background:linear-gradient(135deg,#db2777,#f472b6)}
 .sc-amber .skill-icon{background:linear-gradient(135deg,#d97706,#fbbf24)}
+.sc-cyan .skill-icon{background:var(--grad-cyan)}
 .tech-chips{display:flex;flex-wrap:wrap;gap:9px}
 .tech{display:inline-flex;align-items:center;gap:7px;padding:6px 13px;border-radius:999px;background:var(--chip-bg);border:1px solid var(--line);font-size:.85rem;font-weight:600;color:var(--ink-soft);transition:.25s}
 .tech:hover{transform:translateY(-2px);background:var(--chip-bg-2);border-color:#c4b5fd;color:var(--ink)}

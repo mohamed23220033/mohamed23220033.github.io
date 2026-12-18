@@ -3,7 +3,7 @@
   "use strict";
 
   /* ---------- Typing effect ---------- */
-  var roles = ["Frontend Developer", "React & TypeScript Developer", "Power Platform Developer", "Problem Solver · ICPC/ECPC"];
+  var roles = ["Solutions Developer", "Cloud & Agile Developer", "Full-Stack Developer", "Problem Solver · ICPC/ECPC"];
   var typedEl = document.getElementById("typed");
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (typedEl) {
